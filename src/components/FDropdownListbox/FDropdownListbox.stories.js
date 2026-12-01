@@ -432,3 +432,17 @@ export const InfoText = () => ({
         };
     },
 });
+
+export const ButtonLabel = () => ({
+    components: { FDropdownListbox },
+    template: `
+        <div>
+            <FDropdownListbox :data="data" button-label="Fixed button label" />
+        </div>
+    `,
+    data() {
+        return {
+            data: [...data],
+        };
+    },
+});

@@ -17,7 +17,8 @@
             @[keydownEvent]="onKeydown"
         >
             <span class="fdropdownlistbox_button_label">
-                <slot name="button-label" :item="selectedItem">
+                <template v-if="buttonLabel">{{ buttonLabel }}</template>
+                <slot v-else name="button-label" :item="selectedItem">
                     {{ selectedItem.label || buttonInitLabel }}
                 </slot>
             </span>
@@ -115,6 +116,11 @@ export default {
             type: String,
             default: 'Select something',
         },
+        /** Button label. If non-empty string, it is always displayed in the button. */
+        buttonLabel: {
+            type: String,
+            default: '',
+        },
         /** CSS class(es) for button */
         buttonClass: {
             type: String,
@@ -160,7 +166,6 @@ export default {
     data() {
         return {
             selectedItem: {},
-            buttonLabel: this.buttonInitLabel,
             showPopover: false,
             buttonId: getUniqueId(),
         };
