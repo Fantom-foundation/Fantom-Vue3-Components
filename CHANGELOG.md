@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.38.8](https://github.com/Fantom-foundation/Fantom-Vue3-Components/compare/v0.38.7...v0.38.8) (2026-12-01)
+
+
+### Features
+
+* **FDropdownListbox:** add fixed button label prop ([9389e06](https://github.com/Fantom-foundation/Fantom-Vue3-Components/commit/9389e065468442ea4557b0fb9523302d0416a181))
+
 ### [0.38.7](https://github.com/Fantom-foundation/Fantom-Vue3-Components/compare/v0.38.6...v0.38.7) (2026-11-05)
 
 
