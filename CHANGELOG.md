@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.38.9](https://github.com/Fantom-foundation/Fantom-Vue3-Components/compare/v0.38.8...v0.38.9) (2026-12-07)
+
 ### [0.38.8](https://github.com/Fantom-foundation/Fantom-Vue3-Components/compare/v0.38.7...v0.38.8) (2026-12-01)
 
 
